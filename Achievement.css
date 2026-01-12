@@ -1,0 +1,177 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+  }
+  
+  /* ===== PAGE BACKGROUND ===== */
+  body {
+    min-height: 100vh;
+    background: linear-gradient(
+      to bottom,
+      #fff1f4,
+      #ffc6d4,
+      #ffa4bb
+    );
+  }
+  
+  /* ===== PAGE CONTAINER ===== */
+  .achievement-page {
+    max-width: 900px;
+    margin: auto;
+    padding: 48px 20px 80px;
+    text-align: center;
+  }
+  
+  /* ===== TITLE ===== */
+  .page-title {
+    font-size: 2.8rem;
+    color: #c94a6a;
+    font-weight: bold;
+    margin-bottom: 40px;
+    line-height: 1.1;
+  }
+  
+  /* ===== CARD ===== */
+  .achievement-card {
+    margin-bottom: 48px;
+  }
+  
+  /* ===== IMAGE CARD ===== */
+  .achievement-card img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 32px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  }
+  
+  /* ===== TEXT ===== */
+  .achievement-text {
+    margin-top: 16px;
+    font-size: 1.2rem;
+    color: #000;
+  
+  }
+  
+  .achievement-title {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+    color: #c94a6a;
+    font-weight: bold;
+  }
+  
+  /* ===== UPCOMING PLACEHOLDER ===== */
+  .upcoming-box {
+    width: 100%;
+    height: 320px;
+    background: #dcdcdc;
+    border-radius: 32px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    .page-title {
+      font-size: 2.1rem;
+    }
+  
+    .achievement-card img,
+    .upcoming-box {
+      height: auto;
+    }
+  }
+  
+  /* ===== HORIZONTAL TOP NAV BAR ===== */
+.topbar {
+    width: 100%;
+    height: 90px;
+    background-color: #f6c1cc; /* light pink */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px;
+    border-bottom: 4px solid #7a2c3c; /* dark pink line */
+    position: relative;
+    z-index: 10;
+  }
+  
+  /* Logo on the left */
+  .topbar .logo {
+    height: 110px;
+  }
+  
+  /* Hamburger menu on the right */
+  .menu {
+    width: 30px;
+    cursor: pointer;
+  }
+  
+  .menu span {
+    display: block;
+    height: 3px;
+    background-color: #7a2c3c;
+    margin: 6px 0;
+    border-radius: 2px;
+  }
+  /* ===== HERO TEXT ===== */
+  .hero-text {
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+  }
+  
+  .hero-text h1 {
+    font-size: 3.2rem;
+    letter-spacing: 4px;
+    font-weight: bold;
+  }
+  
+  .hero-text p {
+    margin-top: 16px;
+    font-size: 1rem;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* ===== ACHIEVEMENT CARD ===== */
+.achievement-card {
+  max-width: 1100px;
+  margin: 0 auto 90px;
+  text-align: center;
+  margin-top : 20px;
+}
+
+/* Title */
+.achievement-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0px;
+  color: #c94a6a;
+}
+
+.achievement-desc {
+  margin-bottom: 20px;   
+  line-height: 1.6;      
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+ .achievement-card img {
+  margin-bottom: 10px;
+  margin-top: 0px;
+  height: 80%;
+  width: 100%;
+ }
+
+ .Documentation-img img {
+  width: 100%;
+  max-width: 400px;   /* controls image size */
+  height: auto;
+  display: block;
+  margin: 0 auto;     /* center image */
+  object-fit: contain;
+}

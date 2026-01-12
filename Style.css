@@ -1,0 +1,529 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background-color: #f6c1cc;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(#f8ccd6, #f2a4b6);
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.menu {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.hero-content {
+  text-align: center;
+  margin: auto;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+}
+
+.hero-content p {
+  margin-top: 15px;
+  font-size: 1rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* ===== ABOUT ===== */
+.about {
+  background-color: #b3445a;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.about-card {
+  background-color: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.9;
+}
+
+.focus-item {
+  position: relative;
+  height: 200px;
+  padding: 20px;
+  border-radius: 40px;
+  background-image: url("assets/focus-bg.jpg");
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+/* ===== ABOUT SECTION BACKGROUND IMAGE ===== */
+.about {
+  background-color: #5c1f2d;
+  background-image: url("assets/about.jpg");;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(179, 68, 90, 0.75); /* pink overlay */
+  z-index: 0;
+}
+
+/* Keep content above overlay */
+.about > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== FOCUS GRID LAYOUT (UPDATED) ===== */
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+/* ===== ELONGATED RECTANGLE ===== */
+.focus-item {
+  height: 220px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: #5c1f2d 0 8px 20px rgba(0, 0, 0, 0.25);
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-item {
+    height: 180px;
+  }
+}
+.focus h2 {
+  text-align: center;
+  margin: 5 auto 32px;
+  padding-top: 20px;
+}
+
+.focus-item {
+  margin-bottom: 24px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #7a2c3c;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.footer span {
+  font-size: 0.8rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 768px) {
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+  }
+}
+/* ===== MEET THE MEMBERS ===== */
+.members {
+  background: linear-gradient(#8d3448, #5c1f2d);
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+.members-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.members-header span {
+  font-style: italic;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.members-header h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+/* Horizontal scroll container */
+.members-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.members-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.members-scroll::-webkit-scrollbar-thumb {
+  background: #f2a4b6;
+  border-radius: 10px;
+}
+
+/* Member cards */
+.member-card {
+  min-width: 180px;
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 10px;
+  text-align: center;
+  scroll-snap-align: center;
+  color: #5c1f2d;
+}
+
+.member-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.member-card p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+/* ===== HERO PHOTO SECTION ===== */
+.hero-photo {
+  min-height: 100vh;
+  background-image: url("assets/hero-team.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  min-height: 100vh;
+  background-color: rgba(214, 107, 140, 0.75); /* pink opacity */
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HORIZONTAL TOP NAV BAR ===== */
+.topbar {
+  width: 100%;
+  height: 85px;
+  background-color: #f6c1cc; /* light pink */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  border-bottom: 4px solid #7a2c3c; /* dark pink line */
+  position: relative;
+  z-index: 10;
+  }
+
+/* Logo on the left */
+.topbar .logo {
+  height: 110px;
+  margin-top: 20px;
+  margin-right: 80px;
+}
+
+/* Hamburger menu on the right */
+.menu {
+  width: 30px;
+  cursor: pointer;
+}
+
+.menu span {
+  display: block;
+  height: 3px;
+  background-color: #7a2c3c;
+  margin: 6px 0;
+  border-radius: 2px;
+}
+/* ===== HERO TEXT ===== */
+.hero-text {
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero-text p {
+  margin-top: 16px;
+  font-size: 1rem;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== FOCUS ITEM BACKGROUND IMAGES ===== */
+.focus-item {
+  position: relative;
+  color: white;
+  font-weight: bold;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+}
+/* Text stays on top */
+.focus-item {
+  z-index: 1;
+}
+
+/* Individual backgrounds */
+.focus-link:nth-child(1) .focus-item {
+  background-image: url("assets/Vision.jpg");
+}
+
+.focus-link:nth-child(2) .focus-item {
+  background-image: url("assets/Documentation.jpg");
+}
+
+.focus-link:nth-child(3) .focus-item {
+  background-image: url("assets/Outreach.jpg");
+}
+
+.focus-link:nth-child(4) .focus-item {
+  background-image: url("assets/Achivement.jpg");
+}
+
+/* Common background behavior */
+.focus-item {
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Common background behavior */
+.focus-item {
+  background-size: cover;
+  background-position: center;
+}
+
+/* ===== SMOOTH TRANSITION: HERO → ABOUT ===== */
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  background: linear-gradient(
+    to bottom,
+    rgba(214, 107, 140, 0),
+    rgba(179, 68, 90, 0.65)
+  );
+  z-index: 5;
+  pointer-events: none;
+
+}
+/* ===== SMOOTH TRANSITION: ABOUT FADE IN ===== */
+.about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  background: linear-gradient(
+    to top,
+    rgba(179, 68, 90, 0),
+    rgba(179, 68, 90, 1)
+  );
+  z-index: 0;
+}
+/* ===== SMOOTH TRANSITION: MEMBERS → FOCUS ===== */
+.members::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 160px;
+  background: linear-gradient(
+    to bottom,
+    rgba(92, 31, 45, 0),
+    rgba(158, 59, 80, 0.7)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+.focus::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 160px;
+  background: linear-gradient(
+    to top,
+    rgba(158, 59, 80, 0),
+    rgba(158, 59, 80, 0.7)
+  );
+  z-index: 0;
+}
+
+/* Keep focus content above gradient */
+.focus > * {
+  position: relative;
+  z-index: 1;
+}
+/* ===== MEMBERS SECTION BACKGROUND IMAGE ===== */
+.members {
+  background-image: url("assets/member-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  opacity: 0.8;
+}
+.about::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(
+    to bottom,
+    rgba(214, 107, 140, 0),
+    rgba(179, 68, 90, 0.65)
+  );
+  z-index: 5;
+  pointer-events: none;
+}
+.members::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(
+    to top,
+    rgba(158, 59, 80, 0),
+    rgba(158, 59, 80, 0.45)
+  );
+  z-index: 0;
+}
+
+/* Keep focus content above gradient */
+.focus > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== VISION & MISSION SECTION ===== */
+.Vision {
+  background:
+    linear-gradient(
+      rgba(190, 50, 90, 1),
+      rgba(140, 30, 60, 1)
+    ),
+    url("assets/Vision.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+  
+}
+
+.vision-overlay {
+  max-width: 900px;
+  margin: auto;
+}
+
+.Vision h2 {
+  font-size: 2.4rem;
+  margin-bottom: 32px;
+  text-shadow: 2px 2px #000;
+}
+
+/* Vision Card */
+.vision-card {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 32px;
+  border-radius: 20px;
+}
+
+.vision-label {
+  display: inline-block;
+  background: #ffd6e0;
+  color: #7a1d3f;
+  font-weight: bold;
+  padding: 4px 10px;
+  margin: 16px 0 8px;
+}
+
+.vision-card p {
+  line-height: 1.6;
+}
+

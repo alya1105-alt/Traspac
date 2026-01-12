@@ -1,0 +1,170 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #fff1f4,
+    #ffd6e0,
+    #ffc1d1
+  );
+}
+
+/* ===== PAGE CONTAINER ===== */
+.Outreach-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 48px 20px 80px;
+  text-align: center;
+}
+
+/* ===== TITLE ===== */
+.page-title {
+  font-size: 2.8rem;
+  color: #c94a6a;
+  font-weight: bold;
+  margin-bottom: 40px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+/* ===== CARD ===== */
+.Outreach-card {
+  margin-bottom: 48px;
+}
+
+/* ===== IMAGE CARD ===== */
+.Outreach-card img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 32px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== TEXT ===== */
+.Outreach-text {
+  margin-top: 5px;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+/* ===== UPCOMING PLACEHOLDER ===== */
+.upcoming-box {
+  width: 100%;
+  height: 320px;
+  background: #dcdcdc;
+  border-radius: 32px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+  
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2.1rem;
+  }
+
+  .Outreach-card img,
+  .upcoming-box {
+    height: auto;
+  }
+}
+
+/* ===== HORIZONTAL TOP NAV BAR ===== */
+.topbar {
+  width: 100%;
+  height: 90px;
+  background-color: #f6c1cc; /* light pink */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  border-bottom: 4px solid #7a2c3c; /* dark pink line */
+  position: relative;
+  z-index: 10;
+}
+
+/* Logo on the left */
+.topbar .logo {
+  height: 110px;
+}
+
+/* Hamburger menu on the right */
+.menu {
+  width: 30px;
+  cursor: pointer;
+}
+
+.menu span {
+  display: block;
+  height: 3px;
+  background-color: #7a2c3c;
+  margin: 6px 0;
+  border-radius: 2px;
+}
+/* ===== HERO TEXT ===== */
+.hero-text {
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero-text p {
+  margin-top: 16px;
+  font-size: 1rem;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* ===== ACHIEVEMENT CARD ===== */
+.achievement-card {
+  max-width: 1100px;
+  margin: 0 auto 90px;
+  text-align: center;
+}
+
+/* Title */
+.achievement-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+/* ===== HORIZONTAL SCROLL ===== */
+.achievement-scroll {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+}
+
+/* Hide scrollbar (clean look) */
+.achievement-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Images */
+.achievement-scroll img {
+  flex: 0 0 90%;
+  max-width: 900px;
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  scroll-snap-align: center;
+  object-fit: cover;
+}
